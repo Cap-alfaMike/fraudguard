@@ -1,7 +1,7 @@
 -r requirements.txt
 pytest==9.1.1
 pytest-cov==7.1.0
-httpx==0.28.1
+httpx==0.29.0
 matplotlib==3.10.8
 ruff==0.16.8
 tabulate==0.10.0
